@@ -1,14 +1,12 @@
-# RideX — Campus Mobility & Ride Management Platform
+# RideX — A Real-Time Campus Mobility & Ride Management Platform
 
 ## Demo Video
 
 [![RideX Demo Video](https://img.icons8.com/fluency/240/play-button-circled.png)](https://drive.google.com/file/d/1DQSpPrzVHyD86JIPQXUwNFeBCNxJfk3U/view?usp=sharing)
 
-Click above to watch the full system walkthrough of RideX (Campus Ride Management Platform).
+Click above to watch the demo video for the Real-Time Campus Mobility & Ride Management PlatformCampus Mobili
 
 A real-time ride-hailing platform for IIT Roorkee's e-rickshaw network. It connects passengers and drivers through WebSocket-powered live updates, an interactive campus map, and a complete ride lifecycle workflow.
-
-Built for Cultural Council Open Projects 2026.
 
 ---
 
@@ -296,7 +294,3 @@ Redis adapter ready for horizontal scaling of Socket.IO.
 Ensures safe DB disconnect and request draining on shutdown.
 
 ---
-
-## License
-
-MIT
